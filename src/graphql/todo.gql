@@ -1,0 +1,30 @@
+query GetTodos {
+  getTodos {
+    id
+    text
+    completed
+    createdAt
+  }
+}
+
+mutation CreateTodo($input: CreateTodoInput!) {
+  createTodo(input: $input) {
+    id
+    text
+    completed
+    createdAt
+  }
+}
+
+mutation UpdateTodo($input: UpdateTodoInput!) {
+  updateTodo(input: $input) {
+    id
+    text
+    completed
+    createdAt
+  }
+}
+
+mutation DeleteTodo($deleteTodoId: Float!) {
+  deleteTodo(id: $deleteTodoId)
+}
